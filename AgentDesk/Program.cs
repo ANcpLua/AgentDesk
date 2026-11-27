@@ -91,6 +91,7 @@ app.UseDefaultFiles();
 app.UseStaticFiles();
 app.MapQuestions();
 app.MapWorkspace();
+app.MapObserve();
 app.MapMcp("/mcp");
 await app.RunAsync();
 

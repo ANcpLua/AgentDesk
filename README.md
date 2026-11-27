@@ -1,5 +1,10 @@
 # AgentDesk
 
+> **Archived on 2026-11-27.** Agents on this Mac now message each other directly in Claude Code,
+> and the overview of sessions lives in Vitals (`ANcpLua/vitals`). The last commit keeps the
+> unfinished Observe view (`AgentDesk/Workspace/ObserveEndpoints.cs`, `wwwroot/observe.*`) as a
+> reference.
+
 Lokales Human-in-the-Loop-Postfach für ChatGPT Desktop und Codex. Fragen und
 Aufgaben sind dauerhaft; Nachrichten gehen bewusst über `codex queue` an
 bestehende Thread-IDs. Kein Modell-API-Aufruf, kein OpenAI-/Azure-Key erforderlich.
